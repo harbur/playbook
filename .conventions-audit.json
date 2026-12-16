@@ -1,18 +1,24 @@
 {
-  "last_audited": "2026-08-31",
-  "skill_commit": "ec815081a2fe7eeb1e8377978617b6cf5eadccf7",
+  "last_audited": "2026-12-16",
+  "skill_commit": "fe8b35f5543a05ecc44a10485b4dd6f8777f947d",
   "proposed": [
     {
       "gap": "merge-ci-release-workflow",
       "pr": 31,
-      "status": "open",
+      "status": "merged",
       "date": "2026-08-31"
+    },
+    {
+      "gap": "push-trigger-includes-renovate-branch",
+      "pr": 0,
+      "status": "open",
+      "date": "2026-12-16"
     }
   ],
   "open_gaps": [
-    "leaf-page-frontmatter-icon-field (frontmatter carries an `icon` key on every content/docs/*.mdx page; docs-writing says frontmatter is `title` only, sentence case, nothing else unless there is a real reason)",
     "leaf-page-anatomy (about.mdx, onboarding.mdx, how-we-work.mdx, values.mdx, perks.mdx do not follow the docs-writing page anatomy: no Considerations/Best Practices section, no closing cross-link to a neighbouring topic)",
-    "root-index-toc-style (content/docs/index.mdx is a hand-maintained reference-link table of contents with duplicated per-section anchors instead of the fumadocs Cards/overview style used elsewhere in the docs-writing convention; root index is allowed to be a real overview page, but this format is fragile and drifts from the source pages it links into)"
+    "root-index-toc-style (content/docs/index.mdx is a hand-maintained reference-link table of contents with duplicated per-section anchors instead of the fumadocs Cards/overview style used elsewhere in the docs-writing convention; root index is allowed to be a real overview page, but this format is fragile and drifts from the source pages it links into)",
+    "leaf-page-frontmatter-icon-field-reviewed-not-a-gap: every content/docs/*.mdx page carries an `icon` emoji in frontmatter; lib/source.ts's fumadocs loader explicitly wires this up ('icon in frontmatter is an emoji, rendered as-is in the sidebar') to render it in the sidebar. docs-writing/SKILL.md's frontmatter rule ('title only... nothing else unless there is a real reason') explicitly allows a field for a real reason - this is one. Re-checked this round; do not re-flag."
   ],
   "clean": false
 }
