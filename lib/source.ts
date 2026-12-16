@@ -1,6 +1,17 @@
-import { docs } from 'fumadocs-mdx:collections/server';
+import { defineDocs } from 'fumadocs-mdx/macro';
 import { type InferPageType, loader } from 'fumadocs-core/source';
 import { createElement } from 'react';
+
+// Processed Markdown (for getText('processed')) is included by default.
+const docs = defineDocs({
+  dir: 'content/docs',
+  docs: {
+    // Load every page up front so `page.data.body` and `toc` stay synchronous.
+    async: false,
+    // Last Git commit date of each file, used by the sitemap.
+    lastModified: true,
+  },
+});
 
 // See https://fumadocs.dev/docs/headless/source-api for more info
 export const source = loader({
