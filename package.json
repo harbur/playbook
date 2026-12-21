@@ -11,7 +11,7 @@
     "types:check": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "fumadocs-core": "16.20.6",
+    "fumadocs-core": "17.0.2",
     "fumadocs-mdx": "16.1.6",
     "fumadocs-ui": "17.0.2",
     "lucide-react": "^1.0.0",
