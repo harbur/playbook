@@ -3,14 +3,14 @@
 FROM node:26-alpine AS base
 
 # Install dependencies only when needed
-FROM oven/bun:1.4.5 AS deps
+FROM oven/bun:1.5.0 AS deps
 WORKDIR /app
 
 COPY package.json bun.lock* ./
 RUN bun install
 
 # Rebuild the source code only when needed
-FROM oven/bun:1.4.5 AS builder
+FROM oven/bun:1.5.0 AS builder
 WORKDIR /app
 
 # Install git for lastModified dates in sitemap
